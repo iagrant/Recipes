@@ -11,6 +11,19 @@
 - [ ] 1/4tsp salt
 - [ ] 1tsp xanthum gum
 
+Cake batter: 
+1. Preheat oven 350F
+2. Mix cocoa with boiling water and whisk. Add chocolate then mix till melted fully
+3. Once cooled add oil, sugar, yogurt, vanilla. Whisk well and aggressively 
+4. In seperate bowl mix and whisk dry ingredients - flour, bk powder, bk soda, salt, & xanthum gum 
+5. Add dry to wet and whisk aggressively 
+
+6in cake pan: 
+- 350F @ 30mins 
+- turn oven off and let it cool 10mins in oven 
+- cool 10mins out of oven 
+- flip onto cooling rack
+
 
 Mini bundt cakes: 
 - Butter and dust with cocoa powder to not stick
