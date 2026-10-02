@@ -14,16 +14,23 @@
 Cake batter: 
 1. Preheat oven 350F
 2. Mix cocoa with boiling water and whisk. Add chocolate then mix till melted fully
-3. Once cooled add oil, sugar, yogurt, vanilla. Whisk well and aggressively 
-4. In seperate bowl mix and whisk dry ingredients - flour, bk powder, bk soda, salt, & xanthum gum 
-5. Add dry to wet and whisk aggressively 
+3. Cream together sugar, yogurt, and vanilla paste
+4. Once cooled add sugar yogurt mixture and whisk it together 
+5. Add oil and Whisk well
+6. In seperate bowl mix and whisk dry ingredients - flour, bk powder, bk soda, salt, & xanthum gum 
+7. Add dry to wet and whisk aggressively 
+8. Letting batter rest and thicken up seems to help it sink less 15-30mins idk 🤷
 
-6in cake pan: 
+8-9in cake pan: 
 - 350F @ 30mins 
 - turn oven off and let it cool 10mins in oven 
 - cool 10mins out of oven 
 - flip onto cooling rack
-
+2x 6in cake pan: 
+- 350F @ 30mins 
+- turn oven off and let it cool 10mins in oven 
+- cool 10mins out of oven 
+- flip onto cooling rack
 
 Mini bundt cakes: 
 - Butter and dust with cocoa powder to not stick
