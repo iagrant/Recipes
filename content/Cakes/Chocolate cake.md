@@ -2,7 +2,7 @@
 - [ ] 220g boiling water
 - [ ] 70g dark chocolate 
 - [ ] 55g neutral oil
-- [ ] 150g granupated sugar
+- [ ] 150g granulated sugar
 - [ ] 30g vegan Greek yogurt
 - [ ] 1/2tsp vanilla paste 
 - [ ] 135g [[Standard Gluten Free Flour|GF Flour]]
