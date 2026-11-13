@@ -1,21 +1,22 @@
-- [ ] 100g margarine melted and **cooled!**
+- [ ] 100g [vegan butter](https://www.countrycrock.com/en-us/our-products/plant-butter-cream/olive-sticks) melted and **cooled!**
+	- +70% fat, never want low fat % like imperial margarine too much water
 - [ ] 70g fine white sugar
 - [ ] 120g dark brown sugar (if using light reduce flour by 20g)
 - [ ] 1 flaxegg 
 	- 1Tbsp flaxseed meal + 3Tbsp of water let sit for 10-15mins
-- [ ] 1Tsp vanilla 
+- [ ] 1Tsp vanilla paste or liquid if not 
 - [ ] 240g GF Flour (2:1:1 Tapioca:Millet:Sorghum)
-- [ ] 1/2tsp xanthum (increase by 1/8-1/4tsp if using fake egg)
+- [ ] 1/2tsp xanthum
 - [ ] 1/2tsp baking soda
 - [ ] 1tsp baking powder 
 - [ ] 1/2tsp salt
 - [ ] 50g chocolate chips
-- [ ] 50g dark chocolate chips or chopped blocks
+- [ ] 50g dark chocolate chips or chopped dark chocolate baking blocks 70-80%
 
 - Cream sugars with butter
 - add in flaxegg & vanilla
 - whisk dry ingredients in separate bowl
 - add dry to wet
-- Bake 350F 12 or 14mins
+- Bake 350F for 14mins
 - cool on sheet for 5-10mins
-- then rest on racks or eat em
+- then rest on cooling racks

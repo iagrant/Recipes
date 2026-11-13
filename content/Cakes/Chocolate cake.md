@@ -1,4 +1,4 @@
-- [ ] 25g Dutch cocoa
+- [ ] 25g Dutch cocoa powder 
 - [ ] 220g boiling water
 - [ ] 70g dark chocolate 
 - [ ] 55g neutral oil
