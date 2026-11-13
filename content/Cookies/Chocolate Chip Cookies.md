@@ -5,8 +5,8 @@
 - [ ] 1 flaxegg 
 	- 1Tbsp flaxseed meal + 3Tbsp of water let sit for 10-15mins
 - [ ] 1Tsp vanilla paste or liquid if not 
-- [ ] 240g GF Flour (2:1:1 Tapioca:Millet:Sorghum)
-- [ ] 1/2tsp xanthum
+- [ ] 240g [[Standard Gluten Free Flour|GF Flour]] (2:1:1 Tapioca:Millet:Sorghum)
+- [ ] 1/2tsp xanthum gum
 - [ ] 1/2tsp baking soda
 - [ ] 1tsp baking powder 
 - [ ] 1/2tsp salt
