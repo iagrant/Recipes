@@ -1,3 +1,7 @@
+---
+tags:
+  - old
+---
 Dry:
 - 2 cups flour
 - 1 TBsp baking powder
@@ -6,8 +10,8 @@ Dry:
 - 2g xanthan gum
 
 Wet:
-- 1/4c margarine - not melted!
-- 1 cup milk & 1 tsp vinegar - cold!
+- 1/4c vegan butter - not melted!
+- 1 cup fake milk & 1 tsp vinegar - cold!
 	- to replace buttermilk 
 
 1. Whisk dry 

@@ -32,7 +32,7 @@ Cake batter:
 - cool 10mins out of oven 
 - flip onto cooling rack
 
-Mini bundt cakes: 
+6 Mini bundt cakes: 
 - Butter and dust with cocoa powder to not stick
 - 350F @ 18-20mins 
 - turn oven off and leave in for 10mins 

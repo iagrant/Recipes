@@ -3,7 +3,8 @@
 - [ ] 1/2tsp of smoked paprika
 - [ ] 1/2tsp of garlic powder
 - [ ] 1/2tsp of onion powder
-- [ ] 1/2tsp of chili powder 
+- [ ] 1/2tsp of chili powder
+	- I usually do 1/2-1tsp of a few chili powders: ancho, guajilo, chipotle, and normal chili powder 
 - [ ] 1/2tsp of Italian seasoning 
 - [ ] 1/2tsp of salt
 - [ ] 1/2tsp of black pepper 

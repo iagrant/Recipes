@@ -5,7 +5,7 @@
 	- 1Tbsp of flaxseed meal + 3Tbsp of water
 	- can be finicky on 3+ egg recipes 
 - Oat milk or other vegan milk alternative. 
-	- Canned coconut milk can be great due to high fat content
+	- Canned coconut milk can be great for some recipes due to high fat content
 	- water works for somethings in a pinch
 - Violife Vegan Cream Cheese
 	- Philadelphia CC is too sour imo

@@ -1,3 +1,7 @@
+---
+tags:
+  - old
+---
 Wet: 
 - [ ] 1/3c oil
 - [ ] 1c pumpkin

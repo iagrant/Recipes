@@ -1,8 +1,5 @@
 Dry:
-- [ ] 185g GF flour
-	- 50% tapioca
-	- 25% sorghum
-	- 25% millet
+- [ ] 185g [[Standard Gluten Free Flour|GF Flour]]
 - [ ] 30g oat flour
 - [ ] 125g brown sugar
 - [ ] 2tsp baking powder 
@@ -14,7 +11,7 @@ Dry:
 - [ ] 1/8tsp cloves
 
 Wet:
-- [ ] 115g (1stick aka 1/2c) margarine 
+- [ ] 115g (1stick aka 1/2c) vegan butter
 	- replace half with neutral oil to be softer and rise more
 - [ ] 150g oat milk room temp
 - [ ] 1tsp vanilla
@@ -22,7 +19,7 @@ Wet:
 
 Cream Cheese Icing:
 - [ ] 75g Violife cream cheese full fat
-- [ ] 45g margarine unsalted, melted 
+- [ ] 45g vegan butter, melted 
 - [ ] 300g powdered sugar
 - [ ] 2tsp vanilla extract 
 - [ ] 2-3TBsp fake milk
