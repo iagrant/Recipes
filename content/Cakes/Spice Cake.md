@@ -1,7 +1,7 @@
 Dry:
 - [ ] 185g [[Standard Gluten Free Flour|GF Flour]]
 - [ ] 30g oat flour
-- [ ] 125g brown sugar
+- [ ] 125g light brown sugar
 - [ ] 2tsp baking powder 
 - [ ] 1/4tsp xanthum gum
 - [ ] 1/4tsp salt
@@ -28,9 +28,12 @@ Instructions:
 1. Whisk dry ingredients 
 2. Whisk wet ingredients 
 3. Whisk dry into wet ingredients 
-4. Bake: 350F for 30min 
-5. turn oven off and leave in with the door open for 15mins
+4. Bake: 350F
+	- 8in pan: 25-30mins
+	- 6 mini bundts: 18-20mins
+5. turn oven off and leave in with the door open for 10-15mins
 
 Cream Cheese Icing:
-1. Whip cream cheese and margarine untill smooth
-2. Add powdered sugar and vanilla and whip till smooth
+6. Whip cream cheese and margarine untill smooth
+7. Add powdered sugar and vanilla and whip till smooth
+
