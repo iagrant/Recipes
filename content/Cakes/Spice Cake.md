@@ -11,7 +11,7 @@ Dry:
 - [ ] 1/8tsp cloves
 
 Wet:
-- [ ] 115g (1stick aka 1/2c) vegan butter
+- [ ] 115g (1stick aka 1/2c) cold vegan butter
 	- replace half with neutral oil to be softer and rise more
 - [ ] 150g oat milk room temp
 - [ ] 1tsp vanilla
@@ -34,6 +34,6 @@ Instructions:
 5. turn oven off and leave in with the door open for 10-15mins
 
 Cream Cheese Icing:
-6. Whip cream cheese and margarine untill smooth
+6. Whip cream cheese and vegan butter untill smooth
 7. Add powdered sugar and vanilla and whip till smooth
 
