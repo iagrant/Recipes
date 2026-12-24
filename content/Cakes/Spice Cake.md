@@ -1,7 +1,7 @@
 Dry:
 - [ ] 185g [[Standard Gluten Free Flour|GF Flour]]
 - [ ] 30g oat flour
-- [ ] 125g light brown sugar
+- [ ] 125g light or try dark brown sugar
 - [ ] 2tsp baking powder 
 - [ ] 1/4tsp xanthum gum
 - [ ] 1/4tsp salt

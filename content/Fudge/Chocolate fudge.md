@@ -1,5 +1,5 @@
 - [ ] 450g(3cups) chocolate chips 
-- [ ] 160g(2cups) mini marshmellows
+- [ ] 145g(2cups) mini marshmellows
 - [ ] 3tbsp vegan butter
 - [ ] pinch o salt
 - [ ] 1tsp of vanilla 
