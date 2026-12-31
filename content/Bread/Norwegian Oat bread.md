@@ -17,5 +17,5 @@
 3. Mix flour mix, oat flour, oats, and salt.
 4. Add yeast mixture, psyllium gel, butter, and vinegar. Mix until no dry spots remain.
 5. Add the last 40g water if needed. Dough should be soft and sticky but shapeable.
-6. Shape into a greased 9x5 pan. Cover and let rise until visibly puffy, about 45–75 min.
+6. Shape into a greased 9x5 pan. Cover and let rise until visibly puffy, about 50–70 min.
 7. Bake at 400°F for about 45-55min, to 208–210°F inside. Tent with foil if it browns early.
